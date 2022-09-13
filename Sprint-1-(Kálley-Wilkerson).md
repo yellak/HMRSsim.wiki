@@ -1,7 +1,7 @@
-## Notas gerais
+# Notas gerais
 As implementações estão na branch `ros-integration`
 
-## Notas da sprint
+# Notas da sprint
 Com a ajuda do Danilo, coloquei o HMR Sim com a interface ROS para funcionar dentro de containers docker.
 Os nodos ROS conseguem se comunicar entre si mesmo dentro de containers diferentes.
 
